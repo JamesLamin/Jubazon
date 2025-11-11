@@ -1,0 +1,9 @@
+node_modules/
+dist/
+android/app/build/
+.DS_Store
+.env
+server/.env
+*.log
+npm-debug.log*
+yarn-error.log*
